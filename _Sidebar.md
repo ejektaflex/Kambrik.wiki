@@ -1,5 +1,2 @@
-[Getting Started]()
-* [Automatic Registration](AutoRegistration)  
-
-***
+# [Website Wiki](https://kambrik.ejekta.io/)
  
